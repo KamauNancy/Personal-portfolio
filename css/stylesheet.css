@@ -1,0 +1,237 @@
+/* Reset and base styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: sans-serif;
+    background-color: white;
+    line-height: 1.6;
+}
+/* Header section */
+header {
+    background-image: url('../images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+/* Dark overlay for better text readability */
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+header h1,
+header p,
+header nav {
+    position: relative;
+    z-index: 1;
+}
+header h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: goldenrod;
+}
+header p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+/* Navigation */
+nav {
+    text-align: center;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    margin: 0 5px;
+    border-radius: 5px;
+    display: inline-block;
+}
+nav a:hover {
+    background-color: purple;
+}
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+/* Sections */
+section {
+    background-color: white;
+    box-shadow: 0px 2px 5px goldenrod;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+h2 {
+    color: purple;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+/* About Section */
+#about p {
+    text-align: center;
+    color: darkslategray;
+    font-size: 18px;
+}
+/* Skills Section */
+.skill-set {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.skill-set li {
+    background-color: lightgray;
+    border: 1px solid goldenrod;
+    border-radius: 5px;
+    padding: 10px 20px;
+    color: purple;
+    font-weight: bold;
+}
+/* Projects Section */
+.project-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.project-item,
+.project {
+    border: 1px solid gray;
+    border-radius: 5px;
+    flex: 1 1 250px;
+    text-align: center;
+    background-color: lightgray;
+    padding: 20px;
+}
+.project-item h3,
+.project h3 {
+    color: purple;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+.project-item p,
+.project p {
+    color: darkslategray;
+    margin-bottom: 15px;
+}
+.project-item img,
+.project img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+/* Contact Info Section */
+.contact-info {
+    text-align: center;
+}
+.contact-info p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+.contact-info a {
+    color: purple;
+    text-decoration: none;
+    font-weight: bold;
+}
+.contact-info a:hover {
+    text-decoration: underline;
+}
+/* Contact Form Section */
+#contact-form {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: white;
+    box-shadow: 0px 2px 5px goldenrod;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: purple;
+}
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid goldenrod;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-family: sans-serif;
+}
+
+form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+form button {
+    background-color: goldenrod;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    color: purple;
+    font-weight: bold;
+    width: 100%;
+}
+form button:hover {
+    background-color: purple;
+    color: goldenrod;
+}
+/* Footer */
+footer {
+    background-color: goldenrod;
+    text-align: center;
+    padding: 20px;
+    color: purple;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px auto;
+        width: fit-content;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .project-grid {
+        flex-direction: column;
+    }
+
+    .skill-set {
+        flex-direction: column;
+    }
+}
